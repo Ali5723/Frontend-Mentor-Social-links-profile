@@ -1,0 +1,14 @@
+.attribution {
+  font-size: 15px;
+  text-align: center;
+  color: var(--color-White);
+  width: 100vw;
+  position: absolute;
+  bottom: 0%;
+}
+.attribution a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--color-Green);
+}

@@ -1,0 +1,44 @@
+.container {
+  width: 24rem;
+  height: 35rem;
+  background-color: var(--color-Grey-800);
+  border-radius: 1rem;
+  display: grid;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem 0;
+}
+.container img {
+  border-radius: 50%;
+  width: 7rem;
+  margin: auto;
+}
+.container img + h1,
+.container img + h1 + h3 {
+  font-weight: 600;
+}
+.container img + h1 {
+  margin: 1rem 0 0;
+}
+.container img + h1 + h3 {
+  color: var(--color-Green);
+}
+.container img + h1 + h3 + p {
+  margin: 1rem 0;
+}
+.container .button {
+  font-weight: 600;
+  border-radius: 0.5rem;
+  background-color: var(--color-Grey-700);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.container .button:hover {
+  background-color: var(--color-Green);
+  color: var(--color-Grey-900);
+}
